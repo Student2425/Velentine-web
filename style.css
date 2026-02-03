@@ -1,0 +1,48 @@
+:root {
+    --soft-pink: #fff0f3;
+    --deep-rose: #ff4d6d;
+    --text-color: #590d22;
+}
+
+body {
+    margin: 0; padding: 0;
+    background-color: var(--soft-pink);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden;
+}
+
+.page {
+    display: none;
+    height: 100vh;
+    width: 100vw;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.active { display: flex; }
+
+#countdown {
+    font-size: 10rem;
+    font-weight: bold;
+    color: var(--deep-rose);
+    transition: all 0.5s ease;
+}
+
+#treeCanvas {
+    position: absolute;
+    bottom: 0;
+}
+
+#bloom-message {
+    font-size: 1.5rem;
+    font-style: italic;
+    margin-top: 20px;
+    z-index: 10;
+}
+
+.hidden { opacity: 0; }
+
+
